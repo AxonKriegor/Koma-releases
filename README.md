@@ -18,8 +18,13 @@ instala; tus bibliotecas, ajustes y lo leído no se tocan.
 
 ## Firma
 
-Los instaladores y todos los archivos del programa van firmados, con sello de tiempo. Si Windows avisa que el
-archivo no es habitual, es porque la versión es nueva: la firma se puede ver en Propiedades › Firmas digitales.
+Free code signing provided by [SignPath.io](https://about.signpath.io), certificate by
+[SignPath Foundation](https://signpath.org).
+
+El instalador y los archivos propios de Koma van firmados, con sello de tiempo; las bibliotecas de terceros, tal cual
+las publica su autor. Si Windows avisa que el archivo no es habitual, es porque la versión es nueva: la firma se puede
+ver en Propiedades › Firmas digitales. La política completa (qué se firma, quién lo aprueba, privacidad) está en
+[Koma-app](https://github.com/AxonKriegor/Koma-app#política-de-firma-de-código).
 
 ## Código fuente
 
