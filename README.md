@@ -8,7 +8,8 @@ Aquí se publican los instaladores de **Koma**: manga, series, lector y herramie
 2. En «Assets», descarga `Koma-X.Y.Z-setup.exe` y ejecútalo.
 
 Requisitos: Windows 10 1809 o posterior, de 64 bits. Se instala solo para tu usuario, sin permisos de administrador
-(salvo dos opciones que lo piden: el permiso de red de Compartir y, en versiones de prueba, el menú de Windows 11).
+(salvo dos opciones que lo piden: el permiso de red de Compartir y, mientras la firma sea la propia de Koma, el menú
+de Windows 11).
 
 ## Actualizar
 
@@ -18,13 +19,15 @@ instala; tus bibliotecas, ajustes y lo leído no se tocan.
 
 ## Firma
 
-Free code signing provided by [SignPath.io](https://about.signpath.io), certificate by
-[SignPath Foundation](https://signpath.org).
+Por ahora el instalador y los archivos propios de Koma van firmados con un certificado propio de Koma (`CN=Koma`), no
+con uno de una autoridad reconocida por Windows; las bibliotecas de terceros, tal cual las publica su autor.
 
-El instalador y los archivos propios de Koma van firmados, con sello de tiempo; las bibliotecas de terceros, tal cual
-las publica su autor. Si Windows avisa que el archivo no es habitual, es porque la versión es nueva: la firma se puede
-ver en Propiedades › Firmas digitales. La política completa (qué se firma, quién lo aprueba, privacidad) está en
-[Koma-app](https://github.com/AxonKriegor/Koma-app#política-de-firma-de-código).
+- Windows puede avisar que no conoce al editor o que el archivo no es habitual.
+- En equipos con Control inteligente de aplicaciones (Smart App Control), Windows bloquea el instalador.
+- Para comprobar que el archivo es el publicado, compara su SHA-256 (`Get-FileHash Koma-X.Y.Z-setup.exe` en
+  PowerShell) con el que GitHub muestra junto al archivo en la página de la versión.
+
+Qué se firma y la privacidad están en [Koma-app](https://github.com/AxonKriegor/Koma-app#firma-y-privacidad).
 
 ## Código fuente
 
